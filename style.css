@@ -17,5 +17,6 @@ h2{font-size:19px;font-weight:800;line-height:1.3;color:var(--cobalt);margin:24p
 p{margin:0;overflow-wrap:anywhere}.lead{font-size:18px}.date{font-size:15px;font-weight:650;color:#5d5474}
 .mail{display:inline-block;margin-top:14px;padding:10px 20px;background:var(--gold);border:2px solid var(--ink);border-bottom-width:5px;border-radius:12px;color:var(--ink);font-weight:750;text-decoration:none;overflow-wrap:anywhere}
 .mail:hover{background:#ffdf85}
+.insta{display:inline-block;margin-top:10px;padding:10px 0;color:var(--cobalt);font-weight:700;overflow-wrap:anywhere}
 a:focus-visible,select:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px}
 article{display:none}article.on{display:block}
